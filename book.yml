@@ -1,0 +1,20 @@
+slug: al-udda-fi-usul-al-fiqh
+source_id: 15918
+source_key: "15918-ar-al"
+title:
+  original: "العده  في  اصول  الفقه"
+  en: "Al-Udda fi Usul al-Fiqh"
+author:
+  original: "محمد بن حسن شیخ طوسی ( شیخ الطائفه )"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
